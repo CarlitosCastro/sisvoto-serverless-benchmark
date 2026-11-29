@@ -1,0 +1,32 @@
+{
+  "proyecto": "sirada-c6793",
+  "semilla": 20261129,
+  "modo": "--piloto",
+  "repeticiones": 1,
+  "plan": [
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 0,
+      "indiceElector": 20,
+      "tipo": "PILOTO",
+      "desfaseMs": 452
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 0,
+      "indiceElector": 21,
+      "tipo": "PILOTO",
+      "desfaseMs": 32
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 0,
+      "indiceElector": 22,
+      "tipo": "PILOTO",
+      "desfaseMs": 206
+    }
+  ]
+}

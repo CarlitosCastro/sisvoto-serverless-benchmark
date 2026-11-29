@@ -1,0 +1,124 @@
+{
+  "fecha": "2026-11-29T01:38:52.625Z",
+  "proyecto": "sirada-c6793",
+  "global": 16,
+  "mesas": 16,
+  "electores": 16,
+  "solicitudes": 16,
+  "camarasOcupadas": 0,
+  "detalleMesas": [
+    {
+      "mesaId": "MESA-01",
+      "conteos": 7,
+      "electores": 7,
+      "camarasOcupadas": 0,
+      "correcto": true
+    },
+    {
+      "mesaId": "MESA-02",
+      "conteos": 3,
+      "electores": 3,
+      "camarasOcupadas": 0,
+      "correcto": true
+    },
+    {
+      "mesaId": "MESA-03",
+      "conteos": 3,
+      "electores": 3,
+      "camarasOcupadas": 0,
+      "correcto": true
+    },
+    {
+      "mesaId": "MESA-04",
+      "conteos": 3,
+      "electores": 3,
+      "camarasOcupadas": 0,
+      "correcto": true
+    },
+    {
+      "mesaId": "MESA-05",
+      "conteos": 0,
+      "electores": 0,
+      "camarasOcupadas": 0,
+      "correcto": true
+    },
+    {
+      "mesaId": "MESA-06",
+      "conteos": 0,
+      "electores": 0,
+      "camarasOcupadas": 0,
+      "correcto": true
+    },
+    {
+      "mesaId": "MESA-07",
+      "conteos": 0,
+      "electores": 0,
+      "camarasOcupadas": 0,
+      "correcto": true
+    },
+    {
+      "mesaId": "MESA-08",
+      "conteos": 0,
+      "electores": 0,
+      "camarasOcupadas": 0,
+      "correcto": true
+    },
+    {
+      "mesaId": "MESA-09",
+      "conteos": 0,
+      "electores": 0,
+      "camarasOcupadas": 0,
+      "correcto": true
+    },
+    {
+      "mesaId": "MESA-10",
+      "conteos": 0,
+      "electores": 0,
+      "camarasOcupadas": 0,
+      "correcto": true
+    },
+    {
+      "mesaId": "MESA-11",
+      "conteos": 0,
+      "electores": 0,
+      "camarasOcupadas": 0,
+      "correcto": true
+    },
+    {
+      "mesaId": "MESA-12",
+      "conteos": 0,
+      "electores": 0,
+      "camarasOcupadas": 0,
+      "correcto": true
+    },
+    {
+      "mesaId": "MESA-13",
+      "conteos": 0,
+      "electores": 0,
+      "camarasOcupadas": 0,
+      "correcto": true
+    },
+    {
+      "mesaId": "MESA-14",
+      "conteos": 0,
+      "electores": 0,
+      "camarasOcupadas": 0,
+      "correcto": true
+    },
+    {
+      "mesaId": "MESA-15",
+      "conteos": 0,
+      "electores": 0,
+      "camarasOcupadas": 0,
+      "correcto": true
+    },
+    {
+      "mesaId": "MESA-16",
+      "conteos": 0,
+      "electores": 0,
+      "camarasOcupadas": 0,
+      "correcto": true
+    }
+  ],
+  "integridad": true
+}

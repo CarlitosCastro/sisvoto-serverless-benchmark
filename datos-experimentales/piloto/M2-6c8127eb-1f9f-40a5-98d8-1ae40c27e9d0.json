@@ -1,0 +1,26 @@
+{
+  "id": "6c8127eb-1f9f-40a5-98d8-1ae40c27e9d0",
+  "fecha": "2026-11-29T01:29:52.437Z",
+  "proyecto": "sirada-c6793",
+  "tipo": "PILOTO",
+  "modelo": "M2",
+  "descripcion": "Tiempo real",
+  "mesas": 1,
+  "mesaId": "MESA-01",
+  "elector": "E010004",
+  "estado": "EXITOSO",
+  "latenciaSincronizacionMs": 908.709711,
+  "latenciaHabilitacionMs": 908.5709019999999,
+  "diferenciaNotificacionRespuestaMs": 0.13880900000003749,
+  "solicitudId": "f7cf6825-27ea-4a3b-8fa6-8445abe28e1b",
+  "latenciaEmisionMs": 512.7233180000003,
+  "latenciaLiberacionMs": 512.8868430000002,
+  "metricas": {
+    "solicitudesLectura": 0,
+    "lecturasExitosas": 0,
+    "notificacionesServidor": 3,
+    "notificacionesCache": 0,
+    "erroresLectura": 0,
+    "ciclosOmitidos": 0
+  }
+}

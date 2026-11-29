@@ -1,0 +1,66 @@
+# ==========================================
+# DEPENDENCIAS
+# ==========================================
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ==========================================
+# CREDENCIALES Y CONFIGURACIONES PRIVADAS
+# ==========================================
+key*.json
+*serviceAccount*.json
+*service-account*.json
+*.pem
+*.key
+
+.env
+.env.*
+!.env.example
+
+/configuracion/usuarios-research.json
+/configuracion/presidentes-research.json
+/configuracion/firebase.config.cjs
+
+# ==========================================
+# FIREBASE
+# ==========================================
+.firebaserc
+.firebase/
+firebase-debug*.log
+firestore-debug*.log
+/firestore-original.rules
+
+# ==========================================
+# INFORMACIÓN DE PRODUCCIÓN
+# ==========================================
+/backups/
+/backup-firestore.cjs
+/extraer-campo.cjs
+
+# Datos de campo pendientes de anonimización
+/datos-campo/
+
+# ==========================================
+# VERSIONES ANTERIORES DEL MOTOR
+# ==========================================
+*.v1.cjs
+
+# ==========================================
+# ARCHIVOS COMPRIMIDOS
+# ==========================================
+*.zip
+*.tar
+*.tar.gz
+
+# ==========================================
+# ARCHIVOS TEMPORALES
+# ==========================================
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

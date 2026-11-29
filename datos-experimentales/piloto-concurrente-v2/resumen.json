@@ -1,0 +1,19 @@
+{
+  "proyecto": "sirada-c6793",
+  "modo": "--piloto",
+  "ejecucionesPrevistas": 3,
+  "ejecucionesCompletadas": 3,
+  "votosExitosos": 12,
+  "votosConfirmadosTrasError": 0,
+  "recuperacionesExitosas": 0,
+  "intentosRegistrados": 12,
+  "errores": 0,
+  "votosIniciales": 125,
+  "votosFinales": 137,
+  "incremento": 12,
+  "integridadFinal": true,
+  "incrementoCorrecto": true,
+  "camarasOcupadas": 0,
+  "campanaCompleta": true,
+  "fallo": null
+}

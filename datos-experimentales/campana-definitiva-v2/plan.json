@@ -1,0 +1,3728 @@
+{
+  "proyecto": "sirada-c6793",
+  "semilla": 20261129,
+  "modo": "--completa",
+  "repeticiones": 30,
+  "plan": [
+    {
+      "modelo": "M0",
+      "concurrencia": 1,
+      "bloque": 0,
+      "indiceElector": 116,
+      "tipo": "CALENTAMIENTO",
+      "desfaseMs": 452
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 1,
+      "bloque": 0,
+      "indiceElector": 117,
+      "tipo": "CALENTAMIENTO",
+      "desfaseMs": 32
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 1,
+      "bloque": 0,
+      "indiceElector": 118,
+      "tipo": "CALENTAMIENTO",
+      "desfaseMs": 206
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 0,
+      "indiceElector": 119,
+      "tipo": "CALENTAMIENTO",
+      "desfaseMs": 982
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 0,
+      "indiceElector": 120,
+      "tipo": "CALENTAMIENTO",
+      "desfaseMs": 450
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 0,
+      "indiceElector": 121,
+      "tipo": "CALENTAMIENTO",
+      "desfaseMs": 920
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 8,
+      "bloque": 0,
+      "indiceElector": 122,
+      "tipo": "CALENTAMIENTO",
+      "desfaseMs": 167
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 8,
+      "bloque": 0,
+      "indiceElector": 123,
+      "tipo": "CALENTAMIENTO",
+      "desfaseMs": 521
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 8,
+      "bloque": 0,
+      "indiceElector": 124,
+      "tipo": "CALENTAMIENTO",
+      "desfaseMs": 313
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 13,
+      "bloque": 0,
+      "indiceElector": 125,
+      "tipo": "CALENTAMIENTO",
+      "desfaseMs": 784
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 13,
+      "bloque": 0,
+      "indiceElector": 126,
+      "tipo": "CALENTAMIENTO",
+      "desfaseMs": 636
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 13,
+      "bloque": 0,
+      "indiceElector": 127,
+      "tipo": "CALENTAMIENTO",
+      "desfaseMs": 367
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 16,
+      "bloque": 0,
+      "indiceElector": 128,
+      "tipo": "CALENTAMIENTO",
+      "desfaseMs": 433
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 16,
+      "bloque": 0,
+      "indiceElector": 129,
+      "tipo": "CALENTAMIENTO",
+      "desfaseMs": 996
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 16,
+      "bloque": 0,
+      "indiceElector": 130,
+      "tipo": "CALENTAMIENTO",
+      "desfaseMs": 385
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 1,
+      "indiceElector": 131,
+      "tipo": "MEDICION",
+      "desfaseMs": 225
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 1,
+      "indiceElector": 132,
+      "tipo": "MEDICION",
+      "desfaseMs": 225
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 1,
+      "indiceElector": 133,
+      "tipo": "MEDICION",
+      "desfaseMs": 225
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 1,
+      "bloque": 1,
+      "indiceElector": 134,
+      "tipo": "MEDICION",
+      "desfaseMs": 585
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 1,
+      "bloque": 1,
+      "indiceElector": 135,
+      "tipo": "MEDICION",
+      "desfaseMs": 585
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 1,
+      "bloque": 1,
+      "indiceElector": 136,
+      "tipo": "MEDICION",
+      "desfaseMs": 585
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 16,
+      "bloque": 1,
+      "indiceElector": 137,
+      "tipo": "MEDICION",
+      "desfaseMs": 90
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 16,
+      "bloque": 1,
+      "indiceElector": 138,
+      "tipo": "MEDICION",
+      "desfaseMs": 90
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 16,
+      "bloque": 1,
+      "indiceElector": 139,
+      "tipo": "MEDICION",
+      "desfaseMs": 90
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 8,
+      "bloque": 1,
+      "indiceElector": 140,
+      "tipo": "MEDICION",
+      "desfaseMs": 329
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 8,
+      "bloque": 1,
+      "indiceElector": 141,
+      "tipo": "MEDICION",
+      "desfaseMs": 329
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 8,
+      "bloque": 1,
+      "indiceElector": 142,
+      "tipo": "MEDICION",
+      "desfaseMs": 329
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 13,
+      "bloque": 1,
+      "indiceElector": 143,
+      "tipo": "MEDICION",
+      "desfaseMs": 998
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 13,
+      "bloque": 1,
+      "indiceElector": 144,
+      "tipo": "MEDICION",
+      "desfaseMs": 998
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 13,
+      "bloque": 1,
+      "indiceElector": 145,
+      "tipo": "MEDICION",
+      "desfaseMs": 998
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 8,
+      "bloque": 2,
+      "indiceElector": 146,
+      "tipo": "MEDICION",
+      "desfaseMs": 313
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 8,
+      "bloque": 2,
+      "indiceElector": 147,
+      "tipo": "MEDICION",
+      "desfaseMs": 313
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 8,
+      "bloque": 2,
+      "indiceElector": 148,
+      "tipo": "MEDICION",
+      "desfaseMs": 313
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 13,
+      "bloque": 2,
+      "indiceElector": 149,
+      "tipo": "MEDICION",
+      "desfaseMs": 827
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 13,
+      "bloque": 2,
+      "indiceElector": 150,
+      "tipo": "MEDICION",
+      "desfaseMs": 827
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 13,
+      "bloque": 2,
+      "indiceElector": 151,
+      "tipo": "MEDICION",
+      "desfaseMs": 827
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 1,
+      "bloque": 2,
+      "indiceElector": 152,
+      "tipo": "MEDICION",
+      "desfaseMs": 459
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 1,
+      "bloque": 2,
+      "indiceElector": 153,
+      "tipo": "MEDICION",
+      "desfaseMs": 459
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 1,
+      "bloque": 2,
+      "indiceElector": 154,
+      "tipo": "MEDICION",
+      "desfaseMs": 459
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 16,
+      "bloque": 2,
+      "indiceElector": 155,
+      "tipo": "MEDICION",
+      "desfaseMs": 275
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 16,
+      "bloque": 2,
+      "indiceElector": 156,
+      "tipo": "MEDICION",
+      "desfaseMs": 275
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 16,
+      "bloque": 2,
+      "indiceElector": 157,
+      "tipo": "MEDICION",
+      "desfaseMs": 275
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 2,
+      "indiceElector": 158,
+      "tipo": "MEDICION",
+      "desfaseMs": 554
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 2,
+      "indiceElector": 159,
+      "tipo": "MEDICION",
+      "desfaseMs": 554
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 2,
+      "indiceElector": 160,
+      "tipo": "MEDICION",
+      "desfaseMs": 554
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 1,
+      "bloque": 3,
+      "indiceElector": 161,
+      "tipo": "MEDICION",
+      "desfaseMs": 553
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 1,
+      "bloque": 3,
+      "indiceElector": 162,
+      "tipo": "MEDICION",
+      "desfaseMs": 553
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 1,
+      "bloque": 3,
+      "indiceElector": 163,
+      "tipo": "MEDICION",
+      "desfaseMs": 553
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 3,
+      "indiceElector": 164,
+      "tipo": "MEDICION",
+      "desfaseMs": 364
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 3,
+      "indiceElector": 165,
+      "tipo": "MEDICION",
+      "desfaseMs": 364
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 3,
+      "indiceElector": 166,
+      "tipo": "MEDICION",
+      "desfaseMs": 364
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 16,
+      "bloque": 3,
+      "indiceElector": 167,
+      "tipo": "MEDICION",
+      "desfaseMs": 670
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 16,
+      "bloque": 3,
+      "indiceElector": 168,
+      "tipo": "MEDICION",
+      "desfaseMs": 670
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 16,
+      "bloque": 3,
+      "indiceElector": 169,
+      "tipo": "MEDICION",
+      "desfaseMs": 670
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 8,
+      "bloque": 3,
+      "indiceElector": 170,
+      "tipo": "MEDICION",
+      "desfaseMs": 785
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 8,
+      "bloque": 3,
+      "indiceElector": 171,
+      "tipo": "MEDICION",
+      "desfaseMs": 785
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 8,
+      "bloque": 3,
+      "indiceElector": 172,
+      "tipo": "MEDICION",
+      "desfaseMs": 785
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 13,
+      "bloque": 3,
+      "indiceElector": 173,
+      "tipo": "MEDICION",
+      "desfaseMs": 661
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 13,
+      "bloque": 3,
+      "indiceElector": 174,
+      "tipo": "MEDICION",
+      "desfaseMs": 661
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 13,
+      "bloque": 3,
+      "indiceElector": 175,
+      "tipo": "MEDICION",
+      "desfaseMs": 661
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 4,
+      "indiceElector": 176,
+      "tipo": "MEDICION",
+      "desfaseMs": 426
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 4,
+      "indiceElector": 177,
+      "tipo": "MEDICION",
+      "desfaseMs": 426
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 4,
+      "indiceElector": 178,
+      "tipo": "MEDICION",
+      "desfaseMs": 426
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 8,
+      "bloque": 4,
+      "indiceElector": 179,
+      "tipo": "MEDICION",
+      "desfaseMs": 113
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 8,
+      "bloque": 4,
+      "indiceElector": 180,
+      "tipo": "MEDICION",
+      "desfaseMs": 113
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 8,
+      "bloque": 4,
+      "indiceElector": 181,
+      "tipo": "MEDICION",
+      "desfaseMs": 113
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 16,
+      "bloque": 4,
+      "indiceElector": 182,
+      "tipo": "MEDICION",
+      "desfaseMs": 861
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 16,
+      "bloque": 4,
+      "indiceElector": 183,
+      "tipo": "MEDICION",
+      "desfaseMs": 861
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 16,
+      "bloque": 4,
+      "indiceElector": 184,
+      "tipo": "MEDICION",
+      "desfaseMs": 861
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 1,
+      "bloque": 4,
+      "indiceElector": 185,
+      "tipo": "MEDICION",
+      "desfaseMs": 81
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 1,
+      "bloque": 4,
+      "indiceElector": 186,
+      "tipo": "MEDICION",
+      "desfaseMs": 81
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 1,
+      "bloque": 4,
+      "indiceElector": 187,
+      "tipo": "MEDICION",
+      "desfaseMs": 81
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 13,
+      "bloque": 4,
+      "indiceElector": 188,
+      "tipo": "MEDICION",
+      "desfaseMs": 587
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 13,
+      "bloque": 4,
+      "indiceElector": 189,
+      "tipo": "MEDICION",
+      "desfaseMs": 587
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 13,
+      "bloque": 4,
+      "indiceElector": 190,
+      "tipo": "MEDICION",
+      "desfaseMs": 587
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 5,
+      "indiceElector": 191,
+      "tipo": "MEDICION",
+      "desfaseMs": 380
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 5,
+      "indiceElector": 192,
+      "tipo": "MEDICION",
+      "desfaseMs": 380
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 5,
+      "indiceElector": 193,
+      "tipo": "MEDICION",
+      "desfaseMs": 380
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 1,
+      "bloque": 5,
+      "indiceElector": 194,
+      "tipo": "MEDICION",
+      "desfaseMs": 20
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 1,
+      "bloque": 5,
+      "indiceElector": 195,
+      "tipo": "MEDICION",
+      "desfaseMs": 20
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 1,
+      "bloque": 5,
+      "indiceElector": 196,
+      "tipo": "MEDICION",
+      "desfaseMs": 20
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 13,
+      "bloque": 5,
+      "indiceElector": 197,
+      "tipo": "MEDICION",
+      "desfaseMs": 71
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 13,
+      "bloque": 5,
+      "indiceElector": 198,
+      "tipo": "MEDICION",
+      "desfaseMs": 71
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 13,
+      "bloque": 5,
+      "indiceElector": 199,
+      "tipo": "MEDICION",
+      "desfaseMs": 71
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 16,
+      "bloque": 5,
+      "indiceElector": 200,
+      "tipo": "MEDICION",
+      "desfaseMs": 735
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 16,
+      "bloque": 5,
+      "indiceElector": 201,
+      "tipo": "MEDICION",
+      "desfaseMs": 735
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 16,
+      "bloque": 5,
+      "indiceElector": 202,
+      "tipo": "MEDICION",
+      "desfaseMs": 735
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 8,
+      "bloque": 5,
+      "indiceElector": 203,
+      "tipo": "MEDICION",
+      "desfaseMs": 834
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 8,
+      "bloque": 5,
+      "indiceElector": 204,
+      "tipo": "MEDICION",
+      "desfaseMs": 834
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 8,
+      "bloque": 5,
+      "indiceElector": 205,
+      "tipo": "MEDICION",
+      "desfaseMs": 834
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 13,
+      "bloque": 6,
+      "indiceElector": 206,
+      "tipo": "MEDICION",
+      "desfaseMs": 172
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 13,
+      "bloque": 6,
+      "indiceElector": 207,
+      "tipo": "MEDICION",
+      "desfaseMs": 172
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 13,
+      "bloque": 6,
+      "indiceElector": 208,
+      "tipo": "MEDICION",
+      "desfaseMs": 172
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 8,
+      "bloque": 6,
+      "indiceElector": 209,
+      "tipo": "MEDICION",
+      "desfaseMs": 63
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 8,
+      "bloque": 6,
+      "indiceElector": 210,
+      "tipo": "MEDICION",
+      "desfaseMs": 63
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 8,
+      "bloque": 6,
+      "indiceElector": 211,
+      "tipo": "MEDICION",
+      "desfaseMs": 63
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 6,
+      "indiceElector": 212,
+      "tipo": "MEDICION",
+      "desfaseMs": 120
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 6,
+      "indiceElector": 213,
+      "tipo": "MEDICION",
+      "desfaseMs": 120
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 6,
+      "indiceElector": 214,
+      "tipo": "MEDICION",
+      "desfaseMs": 120
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 16,
+      "bloque": 6,
+      "indiceElector": 215,
+      "tipo": "MEDICION",
+      "desfaseMs": 456
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 16,
+      "bloque": 6,
+      "indiceElector": 216,
+      "tipo": "MEDICION",
+      "desfaseMs": 456
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 16,
+      "bloque": 6,
+      "indiceElector": 217,
+      "tipo": "MEDICION",
+      "desfaseMs": 456
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 1,
+      "bloque": 6,
+      "indiceElector": 218,
+      "tipo": "MEDICION",
+      "desfaseMs": 387
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 1,
+      "bloque": 6,
+      "indiceElector": 219,
+      "tipo": "MEDICION",
+      "desfaseMs": 387
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 1,
+      "bloque": 6,
+      "indiceElector": 220,
+      "tipo": "MEDICION",
+      "desfaseMs": 387
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 13,
+      "bloque": 7,
+      "indiceElector": 221,
+      "tipo": "MEDICION",
+      "desfaseMs": 391
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 13,
+      "bloque": 7,
+      "indiceElector": 222,
+      "tipo": "MEDICION",
+      "desfaseMs": 391
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 13,
+      "bloque": 7,
+      "indiceElector": 223,
+      "tipo": "MEDICION",
+      "desfaseMs": 391
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 8,
+      "bloque": 7,
+      "indiceElector": 224,
+      "tipo": "MEDICION",
+      "desfaseMs": 231
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 8,
+      "bloque": 7,
+      "indiceElector": 225,
+      "tipo": "MEDICION",
+      "desfaseMs": 231
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 8,
+      "bloque": 7,
+      "indiceElector": 226,
+      "tipo": "MEDICION",
+      "desfaseMs": 231
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 16,
+      "bloque": 7,
+      "indiceElector": 227,
+      "tipo": "MEDICION",
+      "desfaseMs": 304
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 16,
+      "bloque": 7,
+      "indiceElector": 228,
+      "tipo": "MEDICION",
+      "desfaseMs": 304
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 16,
+      "bloque": 7,
+      "indiceElector": 229,
+      "tipo": "MEDICION",
+      "desfaseMs": 304
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 1,
+      "bloque": 7,
+      "indiceElector": 230,
+      "tipo": "MEDICION",
+      "desfaseMs": 840
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 1,
+      "bloque": 7,
+      "indiceElector": 231,
+      "tipo": "MEDICION",
+      "desfaseMs": 840
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 1,
+      "bloque": 7,
+      "indiceElector": 232,
+      "tipo": "MEDICION",
+      "desfaseMs": 840
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 7,
+      "indiceElector": 233,
+      "tipo": "MEDICION",
+      "desfaseMs": 156
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 7,
+      "indiceElector": 234,
+      "tipo": "MEDICION",
+      "desfaseMs": 156
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 7,
+      "indiceElector": 235,
+      "tipo": "MEDICION",
+      "desfaseMs": 156
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 8,
+      "indiceElector": 236,
+      "tipo": "MEDICION",
+      "desfaseMs": 886
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 8,
+      "indiceElector": 237,
+      "tipo": "MEDICION",
+      "desfaseMs": 886
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 8,
+      "indiceElector": 238,
+      "tipo": "MEDICION",
+      "desfaseMs": 886
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 8,
+      "bloque": 8,
+      "indiceElector": 239,
+      "tipo": "MEDICION",
+      "desfaseMs": 255
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 8,
+      "bloque": 8,
+      "indiceElector": 240,
+      "tipo": "MEDICION",
+      "desfaseMs": 255
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 8,
+      "bloque": 8,
+      "indiceElector": 241,
+      "tipo": "MEDICION",
+      "desfaseMs": 255
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 1,
+      "bloque": 8,
+      "indiceElector": 242,
+      "tipo": "MEDICION",
+      "desfaseMs": 835
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 1,
+      "bloque": 8,
+      "indiceElector": 243,
+      "tipo": "MEDICION",
+      "desfaseMs": 835
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 1,
+      "bloque": 8,
+      "indiceElector": 244,
+      "tipo": "MEDICION",
+      "desfaseMs": 835
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 16,
+      "bloque": 8,
+      "indiceElector": 245,
+      "tipo": "MEDICION",
+      "desfaseMs": 235
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 16,
+      "bloque": 8,
+      "indiceElector": 246,
+      "tipo": "MEDICION",
+      "desfaseMs": 235
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 16,
+      "bloque": 8,
+      "indiceElector": 247,
+      "tipo": "MEDICION",
+      "desfaseMs": 235
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 13,
+      "bloque": 8,
+      "indiceElector": 248,
+      "tipo": "MEDICION",
+      "desfaseMs": 873
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 13,
+      "bloque": 8,
+      "indiceElector": 249,
+      "tipo": "MEDICION",
+      "desfaseMs": 873
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 13,
+      "bloque": 8,
+      "indiceElector": 250,
+      "tipo": "MEDICION",
+      "desfaseMs": 873
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 8,
+      "bloque": 9,
+      "indiceElector": 251,
+      "tipo": "MEDICION",
+      "desfaseMs": 199
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 8,
+      "bloque": 9,
+      "indiceElector": 252,
+      "tipo": "MEDICION",
+      "desfaseMs": 199
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 8,
+      "bloque": 9,
+      "indiceElector": 253,
+      "tipo": "MEDICION",
+      "desfaseMs": 199
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 16,
+      "bloque": 9,
+      "indiceElector": 254,
+      "tipo": "MEDICION",
+      "desfaseMs": 764
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 16,
+      "bloque": 9,
+      "indiceElector": 255,
+      "tipo": "MEDICION",
+      "desfaseMs": 764
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 16,
+      "bloque": 9,
+      "indiceElector": 256,
+      "tipo": "MEDICION",
+      "desfaseMs": 764
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 9,
+      "indiceElector": 257,
+      "tipo": "MEDICION",
+      "desfaseMs": 927
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 9,
+      "indiceElector": 258,
+      "tipo": "MEDICION",
+      "desfaseMs": 927
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 9,
+      "indiceElector": 259,
+      "tipo": "MEDICION",
+      "desfaseMs": 927
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 1,
+      "bloque": 9,
+      "indiceElector": 260,
+      "tipo": "MEDICION",
+      "desfaseMs": 668
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 1,
+      "bloque": 9,
+      "indiceElector": 261,
+      "tipo": "MEDICION",
+      "desfaseMs": 668
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 1,
+      "bloque": 9,
+      "indiceElector": 262,
+      "tipo": "MEDICION",
+      "desfaseMs": 668
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 13,
+      "bloque": 9,
+      "indiceElector": 263,
+      "tipo": "MEDICION",
+      "desfaseMs": 753
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 13,
+      "bloque": 9,
+      "indiceElector": 264,
+      "tipo": "MEDICION",
+      "desfaseMs": 753
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 13,
+      "bloque": 9,
+      "indiceElector": 265,
+      "tipo": "MEDICION",
+      "desfaseMs": 753
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 16,
+      "bloque": 10,
+      "indiceElector": 266,
+      "tipo": "MEDICION",
+      "desfaseMs": 302
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 16,
+      "bloque": 10,
+      "indiceElector": 267,
+      "tipo": "MEDICION",
+      "desfaseMs": 302
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 16,
+      "bloque": 10,
+      "indiceElector": 268,
+      "tipo": "MEDICION",
+      "desfaseMs": 302
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 10,
+      "indiceElector": 269,
+      "tipo": "MEDICION",
+      "desfaseMs": 792
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 10,
+      "indiceElector": 270,
+      "tipo": "MEDICION",
+      "desfaseMs": 792
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 10,
+      "indiceElector": 271,
+      "tipo": "MEDICION",
+      "desfaseMs": 792
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 13,
+      "bloque": 10,
+      "indiceElector": 272,
+      "tipo": "MEDICION",
+      "desfaseMs": 643
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 13,
+      "bloque": 10,
+      "indiceElector": 273,
+      "tipo": "MEDICION",
+      "desfaseMs": 643
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 13,
+      "bloque": 10,
+      "indiceElector": 274,
+      "tipo": "MEDICION",
+      "desfaseMs": 643
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 1,
+      "bloque": 10,
+      "indiceElector": 275,
+      "tipo": "MEDICION",
+      "desfaseMs": 614
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 1,
+      "bloque": 10,
+      "indiceElector": 276,
+      "tipo": "MEDICION",
+      "desfaseMs": 614
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 1,
+      "bloque": 10,
+      "indiceElector": 277,
+      "tipo": "MEDICION",
+      "desfaseMs": 614
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 8,
+      "bloque": 10,
+      "indiceElector": 278,
+      "tipo": "MEDICION",
+      "desfaseMs": 219
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 8,
+      "bloque": 10,
+      "indiceElector": 279,
+      "tipo": "MEDICION",
+      "desfaseMs": 219
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 8,
+      "bloque": 10,
+      "indiceElector": 280,
+      "tipo": "MEDICION",
+      "desfaseMs": 219
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 11,
+      "indiceElector": 281,
+      "tipo": "MEDICION",
+      "desfaseMs": 84
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 11,
+      "indiceElector": 282,
+      "tipo": "MEDICION",
+      "desfaseMs": 84
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 11,
+      "indiceElector": 283,
+      "tipo": "MEDICION",
+      "desfaseMs": 84
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 1,
+      "bloque": 11,
+      "indiceElector": 284,
+      "tipo": "MEDICION",
+      "desfaseMs": 630
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 1,
+      "bloque": 11,
+      "indiceElector": 285,
+      "tipo": "MEDICION",
+      "desfaseMs": 630
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 1,
+      "bloque": 11,
+      "indiceElector": 286,
+      "tipo": "MEDICION",
+      "desfaseMs": 630
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 13,
+      "bloque": 11,
+      "indiceElector": 287,
+      "tipo": "MEDICION",
+      "desfaseMs": 757
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 13,
+      "bloque": 11,
+      "indiceElector": 288,
+      "tipo": "MEDICION",
+      "desfaseMs": 757
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 13,
+      "bloque": 11,
+      "indiceElector": 289,
+      "tipo": "MEDICION",
+      "desfaseMs": 757
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 16,
+      "bloque": 11,
+      "indiceElector": 290,
+      "tipo": "MEDICION",
+      "desfaseMs": 844
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 16,
+      "bloque": 11,
+      "indiceElector": 291,
+      "tipo": "MEDICION",
+      "desfaseMs": 844
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 16,
+      "bloque": 11,
+      "indiceElector": 292,
+      "tipo": "MEDICION",
+      "desfaseMs": 844
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 8,
+      "bloque": 11,
+      "indiceElector": 293,
+      "tipo": "MEDICION",
+      "desfaseMs": 865
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 8,
+      "bloque": 11,
+      "indiceElector": 294,
+      "tipo": "MEDICION",
+      "desfaseMs": 865
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 8,
+      "bloque": 11,
+      "indiceElector": 295,
+      "tipo": "MEDICION",
+      "desfaseMs": 865
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 16,
+      "bloque": 12,
+      "indiceElector": 296,
+      "tipo": "MEDICION",
+      "desfaseMs": 523
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 16,
+      "bloque": 12,
+      "indiceElector": 297,
+      "tipo": "MEDICION",
+      "desfaseMs": 523
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 16,
+      "bloque": 12,
+      "indiceElector": 298,
+      "tipo": "MEDICION",
+      "desfaseMs": 523
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 8,
+      "bloque": 12,
+      "indiceElector": 299,
+      "tipo": "MEDICION",
+      "desfaseMs": 36
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 8,
+      "bloque": 12,
+      "indiceElector": 300,
+      "tipo": "MEDICION",
+      "desfaseMs": 36
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 8,
+      "bloque": 12,
+      "indiceElector": 301,
+      "tipo": "MEDICION",
+      "desfaseMs": 36
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 1,
+      "bloque": 12,
+      "indiceElector": 302,
+      "tipo": "MEDICION",
+      "desfaseMs": 642
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 1,
+      "bloque": 12,
+      "indiceElector": 303,
+      "tipo": "MEDICION",
+      "desfaseMs": 642
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 1,
+      "bloque": 12,
+      "indiceElector": 304,
+      "tipo": "MEDICION",
+      "desfaseMs": 642
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 12,
+      "indiceElector": 305,
+      "tipo": "MEDICION",
+      "desfaseMs": 190
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 12,
+      "indiceElector": 306,
+      "tipo": "MEDICION",
+      "desfaseMs": 190
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 12,
+      "indiceElector": 307,
+      "tipo": "MEDICION",
+      "desfaseMs": 190
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 13,
+      "bloque": 12,
+      "indiceElector": 308,
+      "tipo": "MEDICION",
+      "desfaseMs": 292
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 13,
+      "bloque": 12,
+      "indiceElector": 309,
+      "tipo": "MEDICION",
+      "desfaseMs": 292
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 13,
+      "bloque": 12,
+      "indiceElector": 310,
+      "tipo": "MEDICION",
+      "desfaseMs": 292
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 13,
+      "bloque": 13,
+      "indiceElector": 311,
+      "tipo": "MEDICION",
+      "desfaseMs": 744
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 13,
+      "bloque": 13,
+      "indiceElector": 312,
+      "tipo": "MEDICION",
+      "desfaseMs": 744
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 13,
+      "bloque": 13,
+      "indiceElector": 313,
+      "tipo": "MEDICION",
+      "desfaseMs": 744
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 13,
+      "indiceElector": 314,
+      "tipo": "MEDICION",
+      "desfaseMs": 645
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 13,
+      "indiceElector": 315,
+      "tipo": "MEDICION",
+      "desfaseMs": 645
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 13,
+      "indiceElector": 316,
+      "tipo": "MEDICION",
+      "desfaseMs": 645
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 16,
+      "bloque": 13,
+      "indiceElector": 317,
+      "tipo": "MEDICION",
+      "desfaseMs": 891
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 16,
+      "bloque": 13,
+      "indiceElector": 318,
+      "tipo": "MEDICION",
+      "desfaseMs": 891
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 16,
+      "bloque": 13,
+      "indiceElector": 319,
+      "tipo": "MEDICION",
+      "desfaseMs": 891
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 1,
+      "bloque": 13,
+      "indiceElector": 320,
+      "tipo": "MEDICION",
+      "desfaseMs": 428
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 1,
+      "bloque": 13,
+      "indiceElector": 321,
+      "tipo": "MEDICION",
+      "desfaseMs": 428
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 1,
+      "bloque": 13,
+      "indiceElector": 322,
+      "tipo": "MEDICION",
+      "desfaseMs": 428
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 8,
+      "bloque": 13,
+      "indiceElector": 323,
+      "tipo": "MEDICION",
+      "desfaseMs": 904
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 8,
+      "bloque": 13,
+      "indiceElector": 324,
+      "tipo": "MEDICION",
+      "desfaseMs": 904
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 8,
+      "bloque": 13,
+      "indiceElector": 325,
+      "tipo": "MEDICION",
+      "desfaseMs": 904
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 16,
+      "bloque": 14,
+      "indiceElector": 326,
+      "tipo": "MEDICION",
+      "desfaseMs": 31
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 16,
+      "bloque": 14,
+      "indiceElector": 327,
+      "tipo": "MEDICION",
+      "desfaseMs": 31
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 16,
+      "bloque": 14,
+      "indiceElector": 328,
+      "tipo": "MEDICION",
+      "desfaseMs": 31
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 14,
+      "indiceElector": 329,
+      "tipo": "MEDICION",
+      "desfaseMs": 655
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 14,
+      "indiceElector": 330,
+      "tipo": "MEDICION",
+      "desfaseMs": 655
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 14,
+      "indiceElector": 331,
+      "tipo": "MEDICION",
+      "desfaseMs": 655
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 13,
+      "bloque": 14,
+      "indiceElector": 332,
+      "tipo": "MEDICION",
+      "desfaseMs": 879
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 13,
+      "bloque": 14,
+      "indiceElector": 333,
+      "tipo": "MEDICION",
+      "desfaseMs": 879
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 13,
+      "bloque": 14,
+      "indiceElector": 334,
+      "tipo": "MEDICION",
+      "desfaseMs": 879
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 8,
+      "bloque": 14,
+      "indiceElector": 335,
+      "tipo": "MEDICION",
+      "desfaseMs": 564
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 8,
+      "bloque": 14,
+      "indiceElector": 336,
+      "tipo": "MEDICION",
+      "desfaseMs": 564
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 8,
+      "bloque": 14,
+      "indiceElector": 337,
+      "tipo": "MEDICION",
+      "desfaseMs": 564
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 1,
+      "bloque": 14,
+      "indiceElector": 338,
+      "tipo": "MEDICION",
+      "desfaseMs": 459
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 1,
+      "bloque": 14,
+      "indiceElector": 339,
+      "tipo": "MEDICION",
+      "desfaseMs": 459
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 1,
+      "bloque": 14,
+      "indiceElector": 340,
+      "tipo": "MEDICION",
+      "desfaseMs": 459
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 13,
+      "bloque": 15,
+      "indiceElector": 341,
+      "tipo": "MEDICION",
+      "desfaseMs": 915
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 13,
+      "bloque": 15,
+      "indiceElector": 342,
+      "tipo": "MEDICION",
+      "desfaseMs": 915
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 13,
+      "bloque": 15,
+      "indiceElector": 343,
+      "tipo": "MEDICION",
+      "desfaseMs": 915
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 1,
+      "bloque": 15,
+      "indiceElector": 344,
+      "tipo": "MEDICION",
+      "desfaseMs": 657
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 1,
+      "bloque": 15,
+      "indiceElector": 345,
+      "tipo": "MEDICION",
+      "desfaseMs": 657
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 1,
+      "bloque": 15,
+      "indiceElector": 346,
+      "tipo": "MEDICION",
+      "desfaseMs": 657
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 8,
+      "bloque": 15,
+      "indiceElector": 347,
+      "tipo": "MEDICION",
+      "desfaseMs": 461
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 8,
+      "bloque": 15,
+      "indiceElector": 348,
+      "tipo": "MEDICION",
+      "desfaseMs": 461
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 8,
+      "bloque": 15,
+      "indiceElector": 349,
+      "tipo": "MEDICION",
+      "desfaseMs": 461
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 16,
+      "bloque": 15,
+      "indiceElector": 350,
+      "tipo": "MEDICION",
+      "desfaseMs": 260
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 16,
+      "bloque": 15,
+      "indiceElector": 351,
+      "tipo": "MEDICION",
+      "desfaseMs": 260
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 16,
+      "bloque": 15,
+      "indiceElector": 352,
+      "tipo": "MEDICION",
+      "desfaseMs": 260
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 15,
+      "indiceElector": 353,
+      "tipo": "MEDICION",
+      "desfaseMs": 124
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 15,
+      "indiceElector": 354,
+      "tipo": "MEDICION",
+      "desfaseMs": 124
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 15,
+      "indiceElector": 355,
+      "tipo": "MEDICION",
+      "desfaseMs": 124
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 1,
+      "bloque": 16,
+      "indiceElector": 356,
+      "tipo": "MEDICION",
+      "desfaseMs": 813
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 1,
+      "bloque": 16,
+      "indiceElector": 357,
+      "tipo": "MEDICION",
+      "desfaseMs": 813
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 1,
+      "bloque": 16,
+      "indiceElector": 358,
+      "tipo": "MEDICION",
+      "desfaseMs": 813
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 8,
+      "bloque": 16,
+      "indiceElector": 359,
+      "tipo": "MEDICION",
+      "desfaseMs": 652
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 8,
+      "bloque": 16,
+      "indiceElector": 360,
+      "tipo": "MEDICION",
+      "desfaseMs": 652
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 8,
+      "bloque": 16,
+      "indiceElector": 361,
+      "tipo": "MEDICION",
+      "desfaseMs": 652
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 13,
+      "bloque": 16,
+      "indiceElector": 362,
+      "tipo": "MEDICION",
+      "desfaseMs": 686
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 13,
+      "bloque": 16,
+      "indiceElector": 363,
+      "tipo": "MEDICION",
+      "desfaseMs": 686
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 13,
+      "bloque": 16,
+      "indiceElector": 364,
+      "tipo": "MEDICION",
+      "desfaseMs": 686
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 16,
+      "bloque": 16,
+      "indiceElector": 365,
+      "tipo": "MEDICION",
+      "desfaseMs": 480
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 16,
+      "bloque": 16,
+      "indiceElector": 366,
+      "tipo": "MEDICION",
+      "desfaseMs": 480
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 16,
+      "bloque": 16,
+      "indiceElector": 367,
+      "tipo": "MEDICION",
+      "desfaseMs": 480
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 16,
+      "indiceElector": 368,
+      "tipo": "MEDICION",
+      "desfaseMs": 646
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 16,
+      "indiceElector": 369,
+      "tipo": "MEDICION",
+      "desfaseMs": 646
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 16,
+      "indiceElector": 370,
+      "tipo": "MEDICION",
+      "desfaseMs": 646
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 13,
+      "bloque": 17,
+      "indiceElector": 371,
+      "tipo": "MEDICION",
+      "desfaseMs": 303
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 13,
+      "bloque": 17,
+      "indiceElector": 372,
+      "tipo": "MEDICION",
+      "desfaseMs": 303
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 13,
+      "bloque": 17,
+      "indiceElector": 373,
+      "tipo": "MEDICION",
+      "desfaseMs": 303
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 1,
+      "bloque": 17,
+      "indiceElector": 374,
+      "tipo": "MEDICION",
+      "desfaseMs": 837
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 1,
+      "bloque": 17,
+      "indiceElector": 375,
+      "tipo": "MEDICION",
+      "desfaseMs": 837
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 1,
+      "bloque": 17,
+      "indiceElector": 376,
+      "tipo": "MEDICION",
+      "desfaseMs": 837
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 8,
+      "bloque": 17,
+      "indiceElector": 377,
+      "tipo": "MEDICION",
+      "desfaseMs": 436
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 8,
+      "bloque": 17,
+      "indiceElector": 378,
+      "tipo": "MEDICION",
+      "desfaseMs": 436
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 8,
+      "bloque": 17,
+      "indiceElector": 379,
+      "tipo": "MEDICION",
+      "desfaseMs": 436
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 17,
+      "indiceElector": 380,
+      "tipo": "MEDICION",
+      "desfaseMs": 537
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 17,
+      "indiceElector": 381,
+      "tipo": "MEDICION",
+      "desfaseMs": 537
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 17,
+      "indiceElector": 382,
+      "tipo": "MEDICION",
+      "desfaseMs": 537
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 16,
+      "bloque": 17,
+      "indiceElector": 383,
+      "tipo": "MEDICION",
+      "desfaseMs": 306
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 16,
+      "bloque": 17,
+      "indiceElector": 384,
+      "tipo": "MEDICION",
+      "desfaseMs": 306
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 16,
+      "bloque": 17,
+      "indiceElector": 385,
+      "tipo": "MEDICION",
+      "desfaseMs": 306
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 8,
+      "bloque": 18,
+      "indiceElector": 386,
+      "tipo": "MEDICION",
+      "desfaseMs": 69
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 8,
+      "bloque": 18,
+      "indiceElector": 387,
+      "tipo": "MEDICION",
+      "desfaseMs": 69
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 8,
+      "bloque": 18,
+      "indiceElector": 388,
+      "tipo": "MEDICION",
+      "desfaseMs": 69
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 18,
+      "indiceElector": 389,
+      "tipo": "MEDICION",
+      "desfaseMs": 501
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 18,
+      "indiceElector": 390,
+      "tipo": "MEDICION",
+      "desfaseMs": 501
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 18,
+      "indiceElector": 391,
+      "tipo": "MEDICION",
+      "desfaseMs": 501
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 16,
+      "bloque": 18,
+      "indiceElector": 392,
+      "tipo": "MEDICION",
+      "desfaseMs": 37
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 16,
+      "bloque": 18,
+      "indiceElector": 393,
+      "tipo": "MEDICION",
+      "desfaseMs": 37
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 16,
+      "bloque": 18,
+      "indiceElector": 394,
+      "tipo": "MEDICION",
+      "desfaseMs": 37
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 13,
+      "bloque": 18,
+      "indiceElector": 395,
+      "tipo": "MEDICION",
+      "desfaseMs": 791
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 13,
+      "bloque": 18,
+      "indiceElector": 396,
+      "tipo": "MEDICION",
+      "desfaseMs": 791
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 13,
+      "bloque": 18,
+      "indiceElector": 397,
+      "tipo": "MEDICION",
+      "desfaseMs": 791
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 1,
+      "bloque": 18,
+      "indiceElector": 398,
+      "tipo": "MEDICION",
+      "desfaseMs": 50
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 1,
+      "bloque": 18,
+      "indiceElector": 399,
+      "tipo": "MEDICION",
+      "desfaseMs": 50
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 1,
+      "bloque": 18,
+      "indiceElector": 400,
+      "tipo": "MEDICION",
+      "desfaseMs": 50
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 13,
+      "bloque": 19,
+      "indiceElector": 401,
+      "tipo": "MEDICION",
+      "desfaseMs": 226
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 13,
+      "bloque": 19,
+      "indiceElector": 402,
+      "tipo": "MEDICION",
+      "desfaseMs": 226
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 13,
+      "bloque": 19,
+      "indiceElector": 403,
+      "tipo": "MEDICION",
+      "desfaseMs": 226
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 8,
+      "bloque": 19,
+      "indiceElector": 404,
+      "tipo": "MEDICION",
+      "desfaseMs": 602
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 8,
+      "bloque": 19,
+      "indiceElector": 405,
+      "tipo": "MEDICION",
+      "desfaseMs": 602
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 8,
+      "bloque": 19,
+      "indiceElector": 406,
+      "tipo": "MEDICION",
+      "desfaseMs": 602
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 1,
+      "bloque": 19,
+      "indiceElector": 407,
+      "tipo": "MEDICION",
+      "desfaseMs": 91
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 1,
+      "bloque": 19,
+      "indiceElector": 408,
+      "tipo": "MEDICION",
+      "desfaseMs": 91
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 1,
+      "bloque": 19,
+      "indiceElector": 409,
+      "tipo": "MEDICION",
+      "desfaseMs": 91
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 19,
+      "indiceElector": 410,
+      "tipo": "MEDICION",
+      "desfaseMs": 723
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 19,
+      "indiceElector": 411,
+      "tipo": "MEDICION",
+      "desfaseMs": 723
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 19,
+      "indiceElector": 412,
+      "tipo": "MEDICION",
+      "desfaseMs": 723
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 16,
+      "bloque": 19,
+      "indiceElector": 413,
+      "tipo": "MEDICION",
+      "desfaseMs": 157
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 16,
+      "bloque": 19,
+      "indiceElector": 414,
+      "tipo": "MEDICION",
+      "desfaseMs": 157
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 16,
+      "bloque": 19,
+      "indiceElector": 415,
+      "tipo": "MEDICION",
+      "desfaseMs": 157
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 8,
+      "bloque": 20,
+      "indiceElector": 416,
+      "tipo": "MEDICION",
+      "desfaseMs": 963
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 8,
+      "bloque": 20,
+      "indiceElector": 417,
+      "tipo": "MEDICION",
+      "desfaseMs": 963
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 8,
+      "bloque": 20,
+      "indiceElector": 418,
+      "tipo": "MEDICION",
+      "desfaseMs": 963
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 20,
+      "indiceElector": 419,
+      "tipo": "MEDICION",
+      "desfaseMs": 875
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 20,
+      "indiceElector": 420,
+      "tipo": "MEDICION",
+      "desfaseMs": 875
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 20,
+      "indiceElector": 421,
+      "tipo": "MEDICION",
+      "desfaseMs": 875
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 16,
+      "bloque": 20,
+      "indiceElector": 422,
+      "tipo": "MEDICION",
+      "desfaseMs": 262
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 16,
+      "bloque": 20,
+      "indiceElector": 423,
+      "tipo": "MEDICION",
+      "desfaseMs": 262
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 16,
+      "bloque": 20,
+      "indiceElector": 424,
+      "tipo": "MEDICION",
+      "desfaseMs": 262
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 13,
+      "bloque": 20,
+      "indiceElector": 425,
+      "tipo": "MEDICION",
+      "desfaseMs": 344
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 13,
+      "bloque": 20,
+      "indiceElector": 426,
+      "tipo": "MEDICION",
+      "desfaseMs": 344
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 13,
+      "bloque": 20,
+      "indiceElector": 427,
+      "tipo": "MEDICION",
+      "desfaseMs": 344
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 1,
+      "bloque": 20,
+      "indiceElector": 428,
+      "tipo": "MEDICION",
+      "desfaseMs": 116
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 1,
+      "bloque": 20,
+      "indiceElector": 429,
+      "tipo": "MEDICION",
+      "desfaseMs": 116
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 1,
+      "bloque": 20,
+      "indiceElector": 430,
+      "tipo": "MEDICION",
+      "desfaseMs": 116
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 16,
+      "bloque": 21,
+      "indiceElector": 431,
+      "tipo": "MEDICION",
+      "desfaseMs": 843
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 16,
+      "bloque": 21,
+      "indiceElector": 432,
+      "tipo": "MEDICION",
+      "desfaseMs": 843
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 16,
+      "bloque": 21,
+      "indiceElector": 433,
+      "tipo": "MEDICION",
+      "desfaseMs": 843
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 21,
+      "indiceElector": 434,
+      "tipo": "MEDICION",
+      "desfaseMs": 199
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 21,
+      "indiceElector": 435,
+      "tipo": "MEDICION",
+      "desfaseMs": 199
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 21,
+      "indiceElector": 436,
+      "tipo": "MEDICION",
+      "desfaseMs": 199
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 8,
+      "bloque": 21,
+      "indiceElector": 437,
+      "tipo": "MEDICION",
+      "desfaseMs": 203
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 8,
+      "bloque": 21,
+      "indiceElector": 438,
+      "tipo": "MEDICION",
+      "desfaseMs": 203
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 8,
+      "bloque": 21,
+      "indiceElector": 439,
+      "tipo": "MEDICION",
+      "desfaseMs": 203
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 13,
+      "bloque": 21,
+      "indiceElector": 440,
+      "tipo": "MEDICION",
+      "desfaseMs": 953
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 13,
+      "bloque": 21,
+      "indiceElector": 441,
+      "tipo": "MEDICION",
+      "desfaseMs": 953
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 13,
+      "bloque": 21,
+      "indiceElector": 442,
+      "tipo": "MEDICION",
+      "desfaseMs": 953
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 1,
+      "bloque": 21,
+      "indiceElector": 443,
+      "tipo": "MEDICION",
+      "desfaseMs": 463
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 1,
+      "bloque": 21,
+      "indiceElector": 444,
+      "tipo": "MEDICION",
+      "desfaseMs": 463
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 1,
+      "bloque": 21,
+      "indiceElector": 445,
+      "tipo": "MEDICION",
+      "desfaseMs": 463
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 8,
+      "bloque": 22,
+      "indiceElector": 446,
+      "tipo": "MEDICION",
+      "desfaseMs": 680
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 8,
+      "bloque": 22,
+      "indiceElector": 447,
+      "tipo": "MEDICION",
+      "desfaseMs": 680
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 8,
+      "bloque": 22,
+      "indiceElector": 448,
+      "tipo": "MEDICION",
+      "desfaseMs": 680
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 1,
+      "bloque": 22,
+      "indiceElector": 449,
+      "tipo": "MEDICION",
+      "desfaseMs": 445
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 1,
+      "bloque": 22,
+      "indiceElector": 450,
+      "tipo": "MEDICION",
+      "desfaseMs": 445
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 1,
+      "bloque": 22,
+      "indiceElector": 451,
+      "tipo": "MEDICION",
+      "desfaseMs": 445
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 22,
+      "indiceElector": 452,
+      "tipo": "MEDICION",
+      "desfaseMs": 261
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 22,
+      "indiceElector": 453,
+      "tipo": "MEDICION",
+      "desfaseMs": 261
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 22,
+      "indiceElector": 454,
+      "tipo": "MEDICION",
+      "desfaseMs": 261
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 13,
+      "bloque": 22,
+      "indiceElector": 455,
+      "tipo": "MEDICION",
+      "desfaseMs": 364
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 13,
+      "bloque": 22,
+      "indiceElector": 456,
+      "tipo": "MEDICION",
+      "desfaseMs": 364
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 13,
+      "bloque": 22,
+      "indiceElector": 457,
+      "tipo": "MEDICION",
+      "desfaseMs": 364
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 16,
+      "bloque": 22,
+      "indiceElector": 458,
+      "tipo": "MEDICION",
+      "desfaseMs": 549
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 16,
+      "bloque": 22,
+      "indiceElector": 459,
+      "tipo": "MEDICION",
+      "desfaseMs": 549
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 16,
+      "bloque": 22,
+      "indiceElector": 460,
+      "tipo": "MEDICION",
+      "desfaseMs": 549
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 23,
+      "indiceElector": 461,
+      "tipo": "MEDICION",
+      "desfaseMs": 367
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 23,
+      "indiceElector": 462,
+      "tipo": "MEDICION",
+      "desfaseMs": 367
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 23,
+      "indiceElector": 463,
+      "tipo": "MEDICION",
+      "desfaseMs": 367
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 16,
+      "bloque": 23,
+      "indiceElector": 464,
+      "tipo": "MEDICION",
+      "desfaseMs": 647
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 16,
+      "bloque": 23,
+      "indiceElector": 465,
+      "tipo": "MEDICION",
+      "desfaseMs": 647
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 16,
+      "bloque": 23,
+      "indiceElector": 466,
+      "tipo": "MEDICION",
+      "desfaseMs": 647
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 8,
+      "bloque": 23,
+      "indiceElector": 467,
+      "tipo": "MEDICION",
+      "desfaseMs": 519
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 8,
+      "bloque": 23,
+      "indiceElector": 468,
+      "tipo": "MEDICION",
+      "desfaseMs": 519
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 8,
+      "bloque": 23,
+      "indiceElector": 469,
+      "tipo": "MEDICION",
+      "desfaseMs": 519
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 13,
+      "bloque": 23,
+      "indiceElector": 470,
+      "tipo": "MEDICION",
+      "desfaseMs": 520
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 13,
+      "bloque": 23,
+      "indiceElector": 471,
+      "tipo": "MEDICION",
+      "desfaseMs": 520
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 13,
+      "bloque": 23,
+      "indiceElector": 472,
+      "tipo": "MEDICION",
+      "desfaseMs": 520
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 1,
+      "bloque": 23,
+      "indiceElector": 473,
+      "tipo": "MEDICION",
+      "desfaseMs": 178
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 1,
+      "bloque": 23,
+      "indiceElector": 474,
+      "tipo": "MEDICION",
+      "desfaseMs": 178
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 1,
+      "bloque": 23,
+      "indiceElector": 475,
+      "tipo": "MEDICION",
+      "desfaseMs": 178
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 1,
+      "bloque": 24,
+      "indiceElector": 476,
+      "tipo": "MEDICION",
+      "desfaseMs": 480
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 1,
+      "bloque": 24,
+      "indiceElector": 477,
+      "tipo": "MEDICION",
+      "desfaseMs": 480
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 1,
+      "bloque": 24,
+      "indiceElector": 478,
+      "tipo": "MEDICION",
+      "desfaseMs": 480
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 16,
+      "bloque": 24,
+      "indiceElector": 479,
+      "tipo": "MEDICION",
+      "desfaseMs": 805
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 16,
+      "bloque": 24,
+      "indiceElector": 480,
+      "tipo": "MEDICION",
+      "desfaseMs": 805
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 16,
+      "bloque": 24,
+      "indiceElector": 481,
+      "tipo": "MEDICION",
+      "desfaseMs": 805
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 8,
+      "bloque": 24,
+      "indiceElector": 482,
+      "tipo": "MEDICION",
+      "desfaseMs": 184
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 8,
+      "bloque": 24,
+      "indiceElector": 483,
+      "tipo": "MEDICION",
+      "desfaseMs": 184
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 8,
+      "bloque": 24,
+      "indiceElector": 484,
+      "tipo": "MEDICION",
+      "desfaseMs": 184
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 24,
+      "indiceElector": 485,
+      "tipo": "MEDICION",
+      "desfaseMs": 527
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 24,
+      "indiceElector": 486,
+      "tipo": "MEDICION",
+      "desfaseMs": 527
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 24,
+      "indiceElector": 487,
+      "tipo": "MEDICION",
+      "desfaseMs": 527
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 13,
+      "bloque": 24,
+      "indiceElector": 488,
+      "tipo": "MEDICION",
+      "desfaseMs": 81
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 13,
+      "bloque": 24,
+      "indiceElector": 489,
+      "tipo": "MEDICION",
+      "desfaseMs": 81
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 13,
+      "bloque": 24,
+      "indiceElector": 490,
+      "tipo": "MEDICION",
+      "desfaseMs": 81
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 25,
+      "indiceElector": 491,
+      "tipo": "MEDICION",
+      "desfaseMs": 305
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 25,
+      "indiceElector": 492,
+      "tipo": "MEDICION",
+      "desfaseMs": 305
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 25,
+      "indiceElector": 493,
+      "tipo": "MEDICION",
+      "desfaseMs": 305
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 16,
+      "bloque": 25,
+      "indiceElector": 494,
+      "tipo": "MEDICION",
+      "desfaseMs": 806
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 16,
+      "bloque": 25,
+      "indiceElector": 495,
+      "tipo": "MEDICION",
+      "desfaseMs": 806
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 16,
+      "bloque": 25,
+      "indiceElector": 496,
+      "tipo": "MEDICION",
+      "desfaseMs": 806
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 1,
+      "bloque": 25,
+      "indiceElector": 497,
+      "tipo": "MEDICION",
+      "desfaseMs": 248
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 1,
+      "bloque": 25,
+      "indiceElector": 498,
+      "tipo": "MEDICION",
+      "desfaseMs": 248
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 1,
+      "bloque": 25,
+      "indiceElector": 499,
+      "tipo": "MEDICION",
+      "desfaseMs": 248
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 8,
+      "bloque": 25,
+      "indiceElector": 500,
+      "tipo": "MEDICION",
+      "desfaseMs": 812
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 8,
+      "bloque": 25,
+      "indiceElector": 501,
+      "tipo": "MEDICION",
+      "desfaseMs": 812
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 8,
+      "bloque": 25,
+      "indiceElector": 502,
+      "tipo": "MEDICION",
+      "desfaseMs": 812
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 13,
+      "bloque": 25,
+      "indiceElector": 503,
+      "tipo": "MEDICION",
+      "desfaseMs": 367
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 13,
+      "bloque": 25,
+      "indiceElector": 504,
+      "tipo": "MEDICION",
+      "desfaseMs": 367
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 13,
+      "bloque": 25,
+      "indiceElector": 505,
+      "tipo": "MEDICION",
+      "desfaseMs": 367
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 13,
+      "bloque": 26,
+      "indiceElector": 506,
+      "tipo": "MEDICION",
+      "desfaseMs": 873
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 13,
+      "bloque": 26,
+      "indiceElector": 507,
+      "tipo": "MEDICION",
+      "desfaseMs": 873
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 13,
+      "bloque": 26,
+      "indiceElector": 508,
+      "tipo": "MEDICION",
+      "desfaseMs": 873
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 8,
+      "bloque": 26,
+      "indiceElector": 509,
+      "tipo": "MEDICION",
+      "desfaseMs": 315
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 8,
+      "bloque": 26,
+      "indiceElector": 510,
+      "tipo": "MEDICION",
+      "desfaseMs": 315
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 8,
+      "bloque": 26,
+      "indiceElector": 511,
+      "tipo": "MEDICION",
+      "desfaseMs": 315
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 16,
+      "bloque": 26,
+      "indiceElector": 512,
+      "tipo": "MEDICION",
+      "desfaseMs": 61
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 16,
+      "bloque": 26,
+      "indiceElector": 513,
+      "tipo": "MEDICION",
+      "desfaseMs": 61
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 16,
+      "bloque": 26,
+      "indiceElector": 514,
+      "tipo": "MEDICION",
+      "desfaseMs": 61
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 26,
+      "indiceElector": 515,
+      "tipo": "MEDICION",
+      "desfaseMs": 795
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 26,
+      "indiceElector": 516,
+      "tipo": "MEDICION",
+      "desfaseMs": 795
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 26,
+      "indiceElector": 517,
+      "tipo": "MEDICION",
+      "desfaseMs": 795
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 1,
+      "bloque": 26,
+      "indiceElector": 518,
+      "tipo": "MEDICION",
+      "desfaseMs": 700
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 1,
+      "bloque": 26,
+      "indiceElector": 519,
+      "tipo": "MEDICION",
+      "desfaseMs": 700
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 1,
+      "bloque": 26,
+      "indiceElector": 520,
+      "tipo": "MEDICION",
+      "desfaseMs": 700
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 13,
+      "bloque": 27,
+      "indiceElector": 521,
+      "tipo": "MEDICION",
+      "desfaseMs": 91
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 13,
+      "bloque": 27,
+      "indiceElector": 522,
+      "tipo": "MEDICION",
+      "desfaseMs": 91
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 13,
+      "bloque": 27,
+      "indiceElector": 523,
+      "tipo": "MEDICION",
+      "desfaseMs": 91
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 8,
+      "bloque": 27,
+      "indiceElector": 524,
+      "tipo": "MEDICION",
+      "desfaseMs": 731
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 8,
+      "bloque": 27,
+      "indiceElector": 525,
+      "tipo": "MEDICION",
+      "desfaseMs": 731
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 8,
+      "bloque": 27,
+      "indiceElector": 526,
+      "tipo": "MEDICION",
+      "desfaseMs": 731
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 1,
+      "bloque": 27,
+      "indiceElector": 527,
+      "tipo": "MEDICION",
+      "desfaseMs": 278
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 1,
+      "bloque": 27,
+      "indiceElector": 528,
+      "tipo": "MEDICION",
+      "desfaseMs": 278
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 1,
+      "bloque": 27,
+      "indiceElector": 529,
+      "tipo": "MEDICION",
+      "desfaseMs": 278
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 27,
+      "indiceElector": 530,
+      "tipo": "MEDICION",
+      "desfaseMs": 382
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 27,
+      "indiceElector": 531,
+      "tipo": "MEDICION",
+      "desfaseMs": 382
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 27,
+      "indiceElector": 532,
+      "tipo": "MEDICION",
+      "desfaseMs": 382
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 16,
+      "bloque": 27,
+      "indiceElector": 533,
+      "tipo": "MEDICION",
+      "desfaseMs": 116
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 16,
+      "bloque": 27,
+      "indiceElector": 534,
+      "tipo": "MEDICION",
+      "desfaseMs": 116
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 16,
+      "bloque": 27,
+      "indiceElector": 535,
+      "tipo": "MEDICION",
+      "desfaseMs": 116
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 1,
+      "bloque": 28,
+      "indiceElector": 536,
+      "tipo": "MEDICION",
+      "desfaseMs": 222
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 1,
+      "bloque": 28,
+      "indiceElector": 537,
+      "tipo": "MEDICION",
+      "desfaseMs": 222
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 1,
+      "bloque": 28,
+      "indiceElector": 538,
+      "tipo": "MEDICION",
+      "desfaseMs": 222
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 28,
+      "indiceElector": 539,
+      "tipo": "MEDICION",
+      "desfaseMs": 688
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 28,
+      "indiceElector": 540,
+      "tipo": "MEDICION",
+      "desfaseMs": 688
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 28,
+      "indiceElector": 541,
+      "tipo": "MEDICION",
+      "desfaseMs": 688
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 8,
+      "bloque": 28,
+      "indiceElector": 542,
+      "tipo": "MEDICION",
+      "desfaseMs": 544
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 8,
+      "bloque": 28,
+      "indiceElector": 543,
+      "tipo": "MEDICION",
+      "desfaseMs": 544
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 8,
+      "bloque": 28,
+      "indiceElector": 544,
+      "tipo": "MEDICION",
+      "desfaseMs": 544
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 16,
+      "bloque": 28,
+      "indiceElector": 545,
+      "tipo": "MEDICION",
+      "desfaseMs": 773
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 16,
+      "bloque": 28,
+      "indiceElector": 546,
+      "tipo": "MEDICION",
+      "desfaseMs": 773
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 16,
+      "bloque": 28,
+      "indiceElector": 547,
+      "tipo": "MEDICION",
+      "desfaseMs": 773
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 13,
+      "bloque": 28,
+      "indiceElector": 548,
+      "tipo": "MEDICION",
+      "desfaseMs": 12
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 13,
+      "bloque": 28,
+      "indiceElector": 549,
+      "tipo": "MEDICION",
+      "desfaseMs": 12
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 13,
+      "bloque": 28,
+      "indiceElector": 550,
+      "tipo": "MEDICION",
+      "desfaseMs": 12
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 13,
+      "bloque": 29,
+      "indiceElector": 551,
+      "tipo": "MEDICION",
+      "desfaseMs": 524
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 13,
+      "bloque": 29,
+      "indiceElector": 552,
+      "tipo": "MEDICION",
+      "desfaseMs": 524
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 13,
+      "bloque": 29,
+      "indiceElector": 553,
+      "tipo": "MEDICION",
+      "desfaseMs": 524
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 29,
+      "indiceElector": 554,
+      "tipo": "MEDICION",
+      "desfaseMs": 421
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 29,
+      "indiceElector": 555,
+      "tipo": "MEDICION",
+      "desfaseMs": 421
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 29,
+      "indiceElector": 556,
+      "tipo": "MEDICION",
+      "desfaseMs": 421
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 8,
+      "bloque": 29,
+      "indiceElector": 557,
+      "tipo": "MEDICION",
+      "desfaseMs": 41
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 8,
+      "bloque": 29,
+      "indiceElector": 558,
+      "tipo": "MEDICION",
+      "desfaseMs": 41
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 8,
+      "bloque": 29,
+      "indiceElector": 559,
+      "tipo": "MEDICION",
+      "desfaseMs": 41
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 16,
+      "bloque": 29,
+      "indiceElector": 560,
+      "tipo": "MEDICION",
+      "desfaseMs": 573
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 16,
+      "bloque": 29,
+      "indiceElector": 561,
+      "tipo": "MEDICION",
+      "desfaseMs": 573
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 16,
+      "bloque": 29,
+      "indiceElector": 562,
+      "tipo": "MEDICION",
+      "desfaseMs": 573
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 1,
+      "bloque": 29,
+      "indiceElector": 563,
+      "tipo": "MEDICION",
+      "desfaseMs": 932
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 1,
+      "bloque": 29,
+      "indiceElector": 564,
+      "tipo": "MEDICION",
+      "desfaseMs": 932
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 1,
+      "bloque": 29,
+      "indiceElector": 565,
+      "tipo": "MEDICION",
+      "desfaseMs": 932
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 1,
+      "bloque": 30,
+      "indiceElector": 566,
+      "tipo": "MEDICION",
+      "desfaseMs": 332
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 1,
+      "bloque": 30,
+      "indiceElector": 567,
+      "tipo": "MEDICION",
+      "desfaseMs": 332
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 1,
+      "bloque": 30,
+      "indiceElector": 568,
+      "tipo": "MEDICION",
+      "desfaseMs": 332
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 8,
+      "bloque": 30,
+      "indiceElector": 569,
+      "tipo": "MEDICION",
+      "desfaseMs": 917
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 8,
+      "bloque": 30,
+      "indiceElector": 570,
+      "tipo": "MEDICION",
+      "desfaseMs": 917
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 8,
+      "bloque": 30,
+      "indiceElector": 571,
+      "tipo": "MEDICION",
+      "desfaseMs": 917
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 4,
+      "bloque": 30,
+      "indiceElector": 572,
+      "tipo": "MEDICION",
+      "desfaseMs": 452
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 4,
+      "bloque": 30,
+      "indiceElector": 573,
+      "tipo": "MEDICION",
+      "desfaseMs": 452
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 4,
+      "bloque": 30,
+      "indiceElector": 574,
+      "tipo": "MEDICION",
+      "desfaseMs": 452
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 13,
+      "bloque": 30,
+      "indiceElector": 575,
+      "tipo": "MEDICION",
+      "desfaseMs": 888
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 13,
+      "bloque": 30,
+      "indiceElector": 576,
+      "tipo": "MEDICION",
+      "desfaseMs": 888
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 13,
+      "bloque": 30,
+      "indiceElector": 577,
+      "tipo": "MEDICION",
+      "desfaseMs": 888
+    },
+    {
+      "modelo": "M0",
+      "concurrencia": 16,
+      "bloque": 30,
+      "indiceElector": 578,
+      "tipo": "MEDICION",
+      "desfaseMs": 491
+    },
+    {
+      "modelo": "M1",
+      "concurrencia": 16,
+      "bloque": 30,
+      "indiceElector": 579,
+      "tipo": "MEDICION",
+      "desfaseMs": 491
+    },
+    {
+      "modelo": "M2",
+      "concurrencia": 16,
+      "bloque": 30,
+      "indiceElector": 580,
+      "tipo": "MEDICION",
+      "desfaseMs": 491
+    }
+  ]
+}

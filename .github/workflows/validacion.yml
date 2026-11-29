@@ -1,0 +1,431 @@
+
+name: SISVOTO Research CI
+
+on:
+  push:
+    branches: [main]
+
+  pull_request:
+    branches: [main]
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+
+  # ==========================================
+  # JOB 1: VALIDACIÓN DEL MOTOR EXPERIMENTAL
+  # ==========================================
+
+  validar-node:
+
+    name: Validar instrumento experimental
+
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24.20.0'
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            functions/package-lock.json
+
+      - name: Configurar npm
+        run: npm install -g npm@12.2.0
+
+      - name: Mostrar versiones del entorno
+        run: |
+          node --version
+          npm --version
+
+      - name: Instalar dependencias del motor
+        run: npm ci
+
+      - name: Instalar dependencias del backend
+        working-directory: functions
+        run: npm ci
+
+      - name: Validar sintaxis del motor experimental
+        run: |
+          for archivo in experimentos/*.cjs; do
+            echo "Validando $archivo"
+            node --check "$archivo" || exit 1
+          done
+
+      - name: Validar configuracion del cliente
+        run: |
+          node --check configuracion/research.config.cjs
+          node --check configuracion/firebase.config.example.cjs
+
+      - name: Validar sintaxis de Cloud Functions
+        run: |
+          for archivo in functions/*.js; do
+            echo "Validando $archivo"
+            node --check "$archivo" || exit 1
+          done
+
+      - name: Validar exportacion de Cloud Functions
+        run: |
+          node <<'JS'
+          const assert = require('node:assert/strict');
+
+          const funciones = require('./functions/index.js');
+
+          const esperadas = [
+              'researchHealth',
+              'researchHabilitarElector',
+              'researchCancelarHabilitacion',
+              'researchEmitirVoto'
+          ];
+
+          for (const nombre of esperadas) {
+
+              assert.equal(
+                  typeof funciones[nombre],
+                  'function',
+                  `Funcion no exportada: ${nombre}`
+              );
+
+              console.log('[OK]', nombre);
+          }
+
+          console.log('CLOUD FUNCTIONS: OK');
+          JS
+
+      - name: Validar proteccion del entorno
+        run: |
+          node <<'JS'
+          const assert = require('node:assert/strict');
+          const { spawnSync } = require('node:child_process');
+
+          const codigo =
+              "require('./configuracion/research.config.cjs')";
+
+          const entorno = { ...process.env };
+
+          delete entorno.SISVOTO_RESEARCH_PROJECT;
+
+          const sinProyecto = spawnSync(
+              process.execPath,
+              ['-e', codigo],
+              { env: entorno }
+          );
+
+          assert.equal(sinProyecto.status, 1);
+
+          const produccion = spawnSync(
+              process.execPath,
+              ['-e', codigo],
+              {
+                  env: {
+                      ...entorno,
+                      SISVOTO_RESEARCH_PROJECT: 'rag-home-3c95a'
+                  }
+              }
+          );
+
+          assert.equal(produccion.status, 1);
+
+          const experimental = spawnSync(
+              process.execPath,
+              ['-e', codigo],
+              {
+                  env: {
+                      ...entorno,
+                      SISVOTO_RESEARCH_PROJECT: 'sisvoto-test'
+                  }
+              }
+          );
+
+          assert.equal(experimental.status, 0);
+
+          console.log('PROTECCION DEL ENTORNO: OK');
+          JS
+
+  # ==========================================
+  # JOB 2: REPRODUCIBILIDAD CIENTIFICA
+  # ==========================================
+
+  reproducir-analisis:
+
+    name: Reproducir analisis estadistico
+
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      # ======================================
+      # INTEGRIDAD DE LOS DATOS ORIGINALES
+      # ======================================
+
+      - name: Verificar integridad de evidencias
+        run: |
+          sha256sum -c documentacion/SHA256SUMS.txt
+
+      # ======================================
+      # CONFIGURACION DE PYTHON
+      # ======================================
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.14.8'
+          cache: pip
+          cache-dependency-path: analisis/requirements.txt
+
+      - name: Mostrar version de Python
+        run: python --version
+
+      - name: Instalar dependencias cientificas
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r analisis/requirements.txt
+          python -m pip check
+
+      # ======================================
+      # ANALISIS ESTADISTICO
+      # ======================================
+
+      - name: Validar sintaxis Python
+        run: |
+          python -m py_compile analisis/analizar_sisvoto.py
+
+      - name: Ejecutar analisis estadistico
+        run: |
+          python analisis/analizar_sisvoto.py
+
+      # ======================================
+      # VERIFICACION DE RESULTADOS CIENTIFICOS
+      # ======================================
+
+      - name: Verificar resultados reproducidos
+        run: |
+          python - <<'PY'
+          import json
+          import numpy as np
+          import pandas as pd
+
+          from pathlib import Path
+
+          base = Path("resultados/tablas")
+
+          tabla = pd.read_csv(
+              base / "descriptivos.csv"
+          )
+
+          pruebas = pd.read_csv(
+              base / "wilcoxon.csv"
+          )
+
+          intervalos = pd.read_csv(
+              base / "p95_ic.csv"
+          )
+
+          # ==================================
+          # VALIDACION DEL DISENO EXPERIMENTAL
+          # ==================================
+
+          assert len(tabla) == 15
+          assert tabla.intentos.sum() == 3780
+          assert tabla.exitos.sum() == 3778
+          assert tabla.errores.sum() == 2
+
+          assert set(tabla.modelo) == {
+              "M0", "M1", "M2"
+          }
+
+          assert set(tabla.mesas) == {
+              1, 4, 8, 13, 16
+          }
+
+          assert tabla.groupby(
+              "modelo"
+          ).intentos.sum().eq(1260).all()
+
+          # ==================================
+          # VALIDACION DEL ESCENARIO PRINCIPAL
+          # ==================================
+
+          m0 = tabla[
+              (tabla.modelo == "M0") &
+              (tabla.mesas == 13)
+          ].iloc[0]
+
+          m1 = tabla[
+              (tabla.modelo == "M1") &
+              (tabla.mesas == 13)
+          ].iloc[0]
+
+          m2 = tabla[
+              (tabla.modelo == "M2") &
+              (tabla.mesas == 13)
+          ].iloc[0]
+
+          assert np.isclose(
+              m0.p95,
+              1565.351,
+              atol=0.01,
+              rtol=0
+          )
+
+          assert np.isclose(
+              m1.p95,
+              1185.738,
+              atol=0.01,
+              rtol=0
+          )
+
+          assert np.isclose(
+              m2.p95,
+              920.484,
+              atol=0.01,
+              rtol=0
+          )
+
+          assert m2.intentos == 390
+          assert m2.exitos == 390
+          assert m2.errores == 0
+
+          assert m2.p95 <= 1000
+
+          # ==================================
+          # VALIDACION DE INTERVALOS BOOTSTRAP
+          # ==================================
+
+          assert len(intervalos) == 15
+
+          ic = intervalos[
+              (intervalos.modelo == "M2") &
+              (intervalos.mesas == 13)
+          ].iloc[0]
+
+          assert np.isclose(
+              ic.ic95_inf,
+              805.08,
+              atol=0.05,
+              rtol=0
+          )
+
+          assert np.isclose(
+              ic.ic95_sup,
+              976.52,
+              atol=0.05,
+              rtol=0
+          )
+
+          assert ic.ic95_sup < 1000
+
+          # ==================================
+          # VALIDACION DE CONTRASTES ESTADISTICOS
+          # ==================================
+
+          assert len(pruebas) == 10
+          assert pruebas.pares.eq(30).all()
+          assert pruebas.p_holm.lt(0.05).all()
+
+          assert pruebas.r_biserial.between(
+              -1, 1
+          ).all()
+
+          # ==================================
+          # VALIDACION DE INTEGRIDAD ELECTORAL
+          # ==================================
+
+          ruta = Path(
+              "datos-experimentales/"
+              "campana-definitiva-v2/"
+              "integridad-final.json"
+          )
+
+          with ruta.open(encoding="utf-8") as f:
+              integridad = json.load(f)
+
+          assert integridad["integridad"] is True
+
+          assert integridad["global"] == 4041
+          assert integridad["mesas"] == 4041
+          assert integridad["electores"] == 4041
+          assert integridad["solicitudes"] == 4041
+
+          assert integridad["camarasOcupadas"] == 0
+
+          # ==================================
+          # REDUCCION PORCENTUAL DE LATENCIA
+          # ==================================
+
+          reduccion_m0 = (
+              1 - m2.p95 / m0.p95
+          ) * 100
+
+          reduccion_m1 = (
+              1 - m2.p95 / m1.p95
+          ) * 100
+
+          print("=" * 50)
+          print("REPRODUCIBILIDAD ESTADISTICA: OK")
+          print("=" * 50)
+
+          print("Intentos:", tabla.intentos.sum())
+          print("Exitos:", tabla.exitos.sum())
+          print("Errores:", tabla.errores.sum())
+
+          print(f"P95 M0: {m0.p95:.2f} ms")
+          print(f"P95 M1: {m1.p95:.2f} ms")
+          print(f"P95 M2: {m2.p95:.2f} ms")
+
+          print(
+              f"IC95% M2: "
+              f"[{ic.ic95_inf:.2f}, "
+              f"{ic.ic95_sup:.2f}] ms"
+          )
+
+          print(
+              f"Reduccion frente a M0: "
+              f"{reduccion_m0:.2f}%"
+          )
+
+          print(
+              f"Reduccion frente a M1: "
+              f"{reduccion_m1:.2f}%"
+          )
+
+          print("Contrastes estadisticos: OK")
+          print("Integridad electoral: OK")
+          print("Umbral experimental: CUMPLIDO")
+          print("=" * 50)
+          PY
+
+      # ======================================
+      # PUBLICACION DE ARTEFACTOS CIENTIFICOS
+      # ======================================
+
+      - name: Publicar resultados cientificos
+        uses: actions/upload-artifact@v4
+        with:
+          name: sisvoto-resultados-cientificos
+
+          path: |
+            resultados/tablas/descriptivos.csv
+            resultados/tablas/wilcoxon.csv
+            resultados/tablas/p95_ic.csv
+            resultados/figuras/mediana.pdf
+            resultados/figuras/mediana.png
+            resultados/figuras/p95.pdf
+            resultados/figuras/p95.png
+            documentacion/SHA256SUMS.txt
+
+          if-no-files-found: error
+
+          retention-days: 90

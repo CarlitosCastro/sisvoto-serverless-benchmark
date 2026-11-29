@@ -1,0 +1,418 @@
+{
+  "tipo": "PRUEBA_CONTROLADA",
+  "fecha": "2026-11-29T01:58:03.400Z",
+  "resultado": {
+    "ejecucionId": "897d736c-92e8-4f86-8da8-b1e31a216938",
+    "fecha": "2026-11-29T01:57:56.505Z",
+    "tipo": "FALLO_CONTROLADO",
+    "modelo": "PRUEBA_RECUPERACION",
+    "bloque": 0,
+    "mesaId": "MESA-01",
+    "elector": "E010030",
+    "solicitudId": "09daa2e1-bcd7-47b0-8cb6-4acee2d750b0",
+    "estado": "ERROR",
+    "fase": "EMISION",
+    "error": "SIMULACION_FALLO_CLIENTE"
+  },
+  "recuperacion": {
+    "fecha": "2026-11-29T01:58:00.428Z",
+    "ejecucionId": "897d736c-92e8-4f86-8da8-b1e31a216938",
+    "modelo": "PRUEBA_RECUPERACION",
+    "bloque": 0,
+    "mesaId": "MESA-01",
+    "elector": "E010030",
+    "solicitudId": "09daa2e1-bcd7-47b0-8cb6-4acee2d750b0",
+    "errorOriginal": "SIMULACION_FALLO_CLIENTE",
+    "antes": {
+      "votoEmitido": false,
+      "habilitacionActiva": true,
+      "camaraId": "CAM01",
+      "electorEnCamara": "E010030",
+      "solicitudProcesada": false
+    },
+    "accion": "REQUIERE_CANCELACION",
+    "votoConfirmado": false,
+    "recuperado": true,
+    "despues": {
+      "votoEmitido": false,
+      "habilitacionActiva": false,
+      "camaraId": "",
+      "electorEnCamara": "",
+      "solicitudProcesada": false
+    },
+    "estadoFinal": "CAMARA_LIBRE"
+  },
+  "integridadInicial": {
+    "fecha": "2026-11-29T01:57:54.636Z",
+    "proyecto": "sirada-c6793",
+    "global": 137,
+    "mesas": 137,
+    "electores": 137,
+    "solicitudes": 137,
+    "camarasOcupadas": 0,
+    "detalleMesas": [
+      {
+        "mesaId": "MESA-01",
+        "conteos": 24,
+        "electores": 24,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-02",
+        "conteos": 17,
+        "electores": 17,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-03",
+        "conteos": 17,
+        "electores": 17,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-04",
+        "conteos": 17,
+        "electores": 17,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-05",
+        "conteos": 8,
+        "electores": 8,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-06",
+        "conteos": 8,
+        "electores": 8,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-07",
+        "conteos": 8,
+        "electores": 8,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-08",
+        "conteos": 8,
+        "electores": 8,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-09",
+        "conteos": 5,
+        "electores": 5,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-10",
+        "conteos": 5,
+        "electores": 5,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-11",
+        "conteos": 5,
+        "electores": 5,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-12",
+        "conteos": 5,
+        "electores": 5,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-13",
+        "conteos": 5,
+        "electores": 5,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-14",
+        "conteos": 2,
+        "electores": 2,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-15",
+        "conteos": 2,
+        "electores": 2,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-16",
+        "conteos": 1,
+        "electores": 1,
+        "camarasOcupadas": 0,
+        "correcto": true
+      }
+    ],
+    "integridad": true
+  },
+  "integridadDuranteFallo": {
+    "fecha": "2026-11-29T01:57:57.581Z",
+    "proyecto": "sirada-c6793",
+    "global": 137,
+    "mesas": 137,
+    "electores": 137,
+    "solicitudes": 137,
+    "camarasOcupadas": 1,
+    "detalleMesas": [
+      {
+        "mesaId": "MESA-01",
+        "conteos": 24,
+        "electores": 24,
+        "camarasOcupadas": 1,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-02",
+        "conteos": 17,
+        "electores": 17,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-03",
+        "conteos": 17,
+        "electores": 17,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-04",
+        "conteos": 17,
+        "electores": 17,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-05",
+        "conteos": 8,
+        "electores": 8,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-06",
+        "conteos": 8,
+        "electores": 8,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-07",
+        "conteos": 8,
+        "electores": 8,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-08",
+        "conteos": 8,
+        "electores": 8,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-09",
+        "conteos": 5,
+        "electores": 5,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-10",
+        "conteos": 5,
+        "electores": 5,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-11",
+        "conteos": 5,
+        "electores": 5,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-12",
+        "conteos": 5,
+        "electores": 5,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-13",
+        "conteos": 5,
+        "electores": 5,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-14",
+        "conteos": 2,
+        "electores": 2,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-15",
+        "conteos": 2,
+        "electores": 2,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-16",
+        "conteos": 1,
+        "electores": 1,
+        "camarasOcupadas": 0,
+        "correcto": true
+      }
+    ],
+    "integridad": true
+  },
+  "integridadFinal": {
+    "fecha": "2026-11-29T01:58:03.400Z",
+    "proyecto": "sirada-c6793",
+    "global": 137,
+    "mesas": 137,
+    "electores": 137,
+    "solicitudes": 137,
+    "camarasOcupadas": 0,
+    "detalleMesas": [
+      {
+        "mesaId": "MESA-01",
+        "conteos": 24,
+        "electores": 24,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-02",
+        "conteos": 17,
+        "electores": 17,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-03",
+        "conteos": 17,
+        "electores": 17,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-04",
+        "conteos": 17,
+        "electores": 17,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-05",
+        "conteos": 8,
+        "electores": 8,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-06",
+        "conteos": 8,
+        "electores": 8,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-07",
+        "conteos": 8,
+        "electores": 8,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-08",
+        "conteos": 8,
+        "electores": 8,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-09",
+        "conteos": 5,
+        "electores": 5,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-10",
+        "conteos": 5,
+        "electores": 5,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-11",
+        "conteos": 5,
+        "electores": 5,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-12",
+        "conteos": 5,
+        "electores": 5,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-13",
+        "conteos": 5,
+        "electores": 5,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-14",
+        "conteos": 2,
+        "electores": 2,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-15",
+        "conteos": 2,
+        "electores": 2,
+        "camarasOcupadas": 0,
+        "correcto": true
+      },
+      {
+        "mesaId": "MESA-16",
+        "conteos": 1,
+        "electores": 1,
+        "camarasOcupadas": 0,
+        "correcto": true
+      }
+    ],
+    "integridad": true
+  },
+  "correcto": true
+}

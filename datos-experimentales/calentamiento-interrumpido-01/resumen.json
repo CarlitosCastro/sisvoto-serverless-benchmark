@@ -1,0 +1,16 @@
+{
+  "proyecto": "sirada-c6793",
+  "modo": "--completa",
+  "ejecucionesPrevistas": 465,
+  "ejecucionesCompletadas": 14,
+  "votosExitosos": 109,
+  "errores": 1,
+  "votosIniciales": 16,
+  "votosFinales": 125,
+  "incremento": 109,
+  "integridadFinal": true,
+  "incrementoCorrecto": true,
+  "camarasOcupadas": 1,
+  "campanaCompleta": false,
+  "fallo": "Error experimental. Campaña detenida."
+}

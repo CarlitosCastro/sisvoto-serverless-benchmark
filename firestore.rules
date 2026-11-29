@@ -1,0 +1,121 @@
+
+rules_version = '2';
+
+service cloud.firestore {
+
+    match /databases/{database}/documents {
+
+        // ======================================
+        // AUTENTICACIÓN EXPERIMENTAL
+        // ======================================
+
+        function esInvestigador() {
+
+            return request.auth != null
+                && request.auth.token.research == true;
+
+        }
+
+        // ======================================
+        // PERFIL DEL PRESIDENTE
+        // ======================================
+
+        function perfil() {
+
+            return get(
+                /databases/$(database)/documents/experimentos_sisvoto/config/usuarios/$(request.auth.uid)
+            ).data;
+
+        }
+
+        function perteneceEleccion(institucionId, eleccionId) {
+
+            return esInvestigador()
+                && perfil().activo == true
+                && perfil().habilitado == true
+                && perfil().rol == 'PRESIDENTE'
+                && perfil().institucionId == institucionId
+                && perfil().eleccionId == eleccionId;
+
+        }
+
+        function perteneceMesa(institucionId, eleccionId, mesaId) {
+
+            return perteneceEleccion(institucionId, eleccionId)
+                && perfil().mesaId == mesaId;
+
+        }
+
+        // ======================================
+        // USUARIOS EXPERIMENTALES
+        // ======================================
+
+        match /experimentos_sisvoto/config/usuarios/{uid} {
+
+            allow get: if esInvestigador()
+                && request.auth.uid == uid;
+
+            allow list, write: if false;
+
+        }
+
+        // ======================================
+        // ELECCIONES EXPERIMENTALES
+        // ======================================
+
+        match /experimentos_sisvoto/config/instituciones/{institucionId}/elecciones/{eleccionId} {
+
+            allow get: if perteneceEleccion(
+                institucionId,
+                eleccionId
+            );
+
+            allow list, write: if false;
+
+            // ==================================
+            // MESAS
+            // ==================================
+
+            match /mesas/{mesaId} {
+
+                allow get: if perteneceMesa(
+                    institucionId,
+                    eleccionId,
+                    mesaId
+                );
+
+                allow list, write: if false;
+
+                // ==============================
+                // CÁMARAS
+                // ==============================
+
+                match /camaras/{camaraId} {
+
+                    allow get: if perteneceMesa(
+                        institucionId,
+                        eleccionId,
+                        mesaId
+                    );
+
+                    allow list, write: if false;
+
+                }
+
+            }
+
+        }
+
+        // ======================================
+        // DENEGAR CUALQUIER OTRO ACCESO
+        // ======================================
+
+        match /{document=**} {
+
+            allow read, write: if false;
+
+        }
+
+    }
+
+}

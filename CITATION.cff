@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+
+message: >
+  Si utiliza este instrumento experimental o sus resultados,
+  cite este repositorio.
+
+title: "SISVOTO Serverless Performance Benchmark"
+
+type: software
+
+authors:
+  - family-names: "Castro Buleje"
+    given-names: "Carlos Yinmel"
+    affiliation: "Universidad Nacional José María Arguedas"
+    email: "ccastro@unajma.edu.pe"
+
+version: "2.0.0"
+
+date-released: 2026-11-28
+
+keywords:
+  - Serverless computing
+  - Electronic voting
+  - Cloud Firestore
+  - Real-time synchronization
+  - Performance evaluation
+  - Experimental benchmarking
+  - DevOps
+  - Reproducible research

@@ -1,0 +1,26 @@
+{
+  "id": "f313e958-15f5-43c1-8be1-22d41a3fc0dd",
+  "fecha": "2026-11-29T01:29:44.451Z",
+  "proyecto": "sirada-c6793",
+  "tipo": "PILOTO",
+  "modelo": "M1",
+  "descripcion": "Polling 500 ms",
+  "mesas": 1,
+  "mesaId": "MESA-01",
+  "elector": "E010003",
+  "estado": "EXITOSO",
+  "latenciaSincronizacionMs": 1044.9871590000002,
+  "latenciaHabilitacionMs": 663.3074270000002,
+  "diferenciaNotificacionRespuestaMs": 381.67973200000006,
+  "solicitudId": "8ae1fa8e-790d-49b4-8881-6bbe18b4f1fc",
+  "latenciaEmisionMs": 507.77197799999976,
+  "latenciaLiberacionMs": 1041.7759059999998,
+  "metricas": {
+    "solicitudesLectura": 12,
+    "lecturasExitosas": 12,
+    "notificacionesServidor": 0,
+    "notificacionesCache": 0,
+    "erroresLectura": 0,
+    "ciclosOmitidos": 0
+  }
+}
